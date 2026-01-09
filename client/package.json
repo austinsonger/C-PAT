@@ -11,7 +11,7 @@
   "private": true,
   "dependencies": {
     "@angular/common": "^19.1.4",
-    "@angular/core": "^19.1.4",
+    "@angular/core": "^19.2.18",
     "@angular/forms": "^19.1.4",
     "@angular/platform-browser": "^19.1.4",
     "@angular/router": "^19.1.4",
